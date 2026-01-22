@@ -1,0 +1,82 @@
+[
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 1,
+    "timestamp": "20251107_003459",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_001_20251107_003459.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 2,
+    "timestamp": "20251107_003529",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_002_20251107_003529.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 3,
+    "timestamp": "20251107_003559",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_003_20251107_003559.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 4,
+    "timestamp": "20251107_003630",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_004_20251107_003630.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 5,
+    "timestamp": "20251107_003700",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_005_20251107_003700.log"
+  }
+]

@@ -1,0 +1,104 @@
+RUN #299
+Timestamp: 20251107_033516
+Return Code: 1
+
+============================================================
+STDOUT:
+============================================================
+============================================================
+MOMENTUM-AWARE TRADER - IMPROVED V2 (Post-70-Run Analysis)
+============================================================
+Features:
+  ✓ Price momentum detection (TIGHTENED: 5% threshold)
+  ✓ Enhanced position flip protection (2% threshold)
+  ✓ TAME-specific risk controls (100k limit vs 150k for CRZY)
+  ✓ Faster adaptive unwinding (tau 0.40/0.30)
+  ✓ Ticker-specific max orders (TAME: 8k, CRZY: 10k)
+  ✓ Momentum threshold: 5.0% (was 4%)
+  ✓ Position flip threshold: 2.0% (was 3%)
+  ✓ CRZY concentration: 150,000 shares
+  ✓ TAME concentration: 100,000 shares (reduced)
+
+IMPROVEMENTS:
+  - 8 extreme TAME losses in 70 runs → tighter TAME controls
+  - 93% of losses from TAME → lower concentration limit
+  - High variance → more aggressive unwinding
+============================================================
+
+
+============================================================
+STDERR:
+============================================================
+Traceback (most recent call last):
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connection.py", line 445, in request
+    self.endheaders()
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/http/client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/http/client.py", line 1058, in _send_output
+    self.send(msg)
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/http/client.py", line 996, in send
+    self.connect()
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connection.py", line 276, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x101bc1c90>: Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=9999): Max retries exceeded with url: /v1/commands/cancel (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x101bc1c90>: Failed to establish a new connection: [Errno 61] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/trader_improved_v2.py", line 542, in <module>
+    API.cancel_all()
+  File "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/api_wrapper.py", line 146, in cancel_all
+    return _post("/commands/cancel")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/api_wrapper.py", line 17, in _post
+    r = requests.post(f"{BASE}{path}", headers=HEADERS, json=payload or None)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhtam/Library/spyder-6/envs/spyder-runtime/lib/python3.11/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=9999): Max retries exceeded with url: /v1/commands/cancel (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x101bc1c90>: Failed to establish a new connection: [Errno 61] Connection refused'))

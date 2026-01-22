@@ -1,0 +1,2802 @@
+[
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 1,
+    "timestamp": "20251107_003459",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_001_20251107_003459.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 2,
+    "timestamp": "20251107_003529",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_002_20251107_003529.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 3,
+    "timestamp": "20251107_003559",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_003_20251107_003559.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 4,
+    "timestamp": "20251107_003630",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_004_20251107_003630.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 5,
+    "timestamp": "20251107_003700",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_005_20251107_003700.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 6,
+    "timestamp": "20251107_003730",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_006_20251107_003730.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 7,
+    "timestamp": "20251107_003800",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_007_20251107_003800.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 8,
+    "timestamp": "20251107_003830",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_008_20251107_003830.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 9,
+    "timestamp": "20251107_003900",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_009_20251107_003900.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 10,
+    "timestamp": "20251107_003930",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_010_20251107_003930.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 11,
+    "timestamp": "20251107_004001",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_011_20251107_004001.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 12,
+    "timestamp": "20251107_004031",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_012_20251107_004031.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 13,
+    "timestamp": "20251107_004101",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_013_20251107_004101.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 14,
+    "timestamp": "20251107_004131",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_014_20251107_004131.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 15,
+    "timestamp": "20251107_004201",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_015_20251107_004201.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 16,
+    "timestamp": "20251107_004231",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_016_20251107_004231.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 17,
+    "timestamp": "20251107_004301",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_017_20251107_004301.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 18,
+    "timestamp": "20251107_004332",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_018_20251107_004332.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 19,
+    "timestamp": "20251107_004402",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_019_20251107_004402.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 20,
+    "timestamp": "20251107_004432",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_020_20251107_004432.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 21,
+    "timestamp": "20251107_004502",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_021_20251107_004502.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 22,
+    "timestamp": "20251107_004532",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_022_20251107_004532.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 23,
+    "timestamp": "20251107_004602",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_023_20251107_004602.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 24,
+    "timestamp": "20251107_004632",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_024_20251107_004632.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 25,
+    "timestamp": "20251107_004703",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_025_20251107_004703.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 26,
+    "timestamp": "20251107_004733",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_026_20251107_004733.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 27,
+    "timestamp": "20251107_004803",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_027_20251107_004803.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 28,
+    "timestamp": "20251107_004833",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_028_20251107_004833.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 29,
+    "timestamp": "20251107_004903",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_029_20251107_004903.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 30,
+    "timestamp": "20251107_004933",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_030_20251107_004933.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 31,
+    "timestamp": "20251107_005004",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_031_20251107_005004.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 32,
+    "timestamp": "20251107_005034",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_032_20251107_005034.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 33,
+    "timestamp": "20251107_005104",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_033_20251107_005104.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 34,
+    "timestamp": "20251107_005134",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_034_20251107_005134.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 35,
+    "timestamp": "20251107_005204",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_035_20251107_005204.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 36,
+    "timestamp": "20251107_005234",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_036_20251107_005234.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 37,
+    "timestamp": "20251107_005304",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_037_20251107_005304.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 38,
+    "timestamp": "20251107_005335",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_038_20251107_005335.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 39,
+    "timestamp": "20251107_005405",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_039_20251107_005405.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 40,
+    "timestamp": "20251107_005435",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_040_20251107_005435.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 41,
+    "timestamp": "20251107_005505",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_041_20251107_005505.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 42,
+    "timestamp": "20251107_005535",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_042_20251107_005535.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 43,
+    "timestamp": "20251107_005605",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_043_20251107_005605.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 44,
+    "timestamp": "20251107_005636",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_044_20251107_005636.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 45,
+    "timestamp": "20251107_005706",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_045_20251107_005706.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 46,
+    "timestamp": "20251107_005736",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_046_20251107_005736.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 47,
+    "timestamp": "20251107_005806",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_047_20251107_005806.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 48,
+    "timestamp": "20251107_005836",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_048_20251107_005836.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 49,
+    "timestamp": "20251107_005906",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_049_20251107_005906.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 50,
+    "timestamp": "20251107_005936",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_050_20251107_005936.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 51,
+    "timestamp": "20251107_010007",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_051_20251107_010007.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 52,
+    "timestamp": "20251107_010037",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_052_20251107_010037.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 53,
+    "timestamp": "20251107_010107",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_053_20251107_010107.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 54,
+    "timestamp": "20251107_010137",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_054_20251107_010137.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 55,
+    "timestamp": "20251107_010207",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_055_20251107_010207.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 56,
+    "timestamp": "20251107_010237",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_056_20251107_010237.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 57,
+    "timestamp": "20251107_010308",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_057_20251107_010308.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 58,
+    "timestamp": "20251107_010338",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_058_20251107_010338.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 59,
+    "timestamp": "20251107_010408",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_059_20251107_010408.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 60,
+    "timestamp": "20251107_010438",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_060_20251107_010438.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 61,
+    "timestamp": "20251107_010508",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_061_20251107_010508.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 62,
+    "timestamp": "20251107_010538",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_062_20251107_010538.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 63,
+    "timestamp": "20251107_010608",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_063_20251107_010608.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 64,
+    "timestamp": "20251107_010639",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_064_20251107_010639.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 65,
+    "timestamp": "20251107_010709",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_065_20251107_010709.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 66,
+    "timestamp": "20251107_010739",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_066_20251107_010739.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 67,
+    "timestamp": "20251107_010809",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_067_20251107_010809.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 68,
+    "timestamp": "20251107_010839",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_068_20251107_010839.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 69,
+    "timestamp": "20251107_010909",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_069_20251107_010909.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 70,
+    "timestamp": "20251107_010940",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_070_20251107_010940.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 71,
+    "timestamp": "20251107_011010",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_071_20251107_011010.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 72,
+    "timestamp": "20251107_011040",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_072_20251107_011040.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 73,
+    "timestamp": "20251107_011110",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_073_20251107_011110.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 74,
+    "timestamp": "20251107_011140",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_074_20251107_011140.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 75,
+    "timestamp": "20251107_011210",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_075_20251107_011210.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 76,
+    "timestamp": "20251107_011240",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_076_20251107_011240.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 77,
+    "timestamp": "20251107_011311",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_077_20251107_011311.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 78,
+    "timestamp": "20251107_011341",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_078_20251107_011341.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 79,
+    "timestamp": "20251107_011411",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_079_20251107_011411.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 80,
+    "timestamp": "20251107_011441",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_080_20251107_011441.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 81,
+    "timestamp": "20251107_011511",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_081_20251107_011511.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 82,
+    "timestamp": "20251107_011541",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_082_20251107_011541.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 83,
+    "timestamp": "20251107_011612",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_083_20251107_011612.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 84,
+    "timestamp": "20251107_011642",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_084_20251107_011642.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 85,
+    "timestamp": "20251107_011712",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_085_20251107_011712.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 86,
+    "timestamp": "20251107_011742",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_086_20251107_011742.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 87,
+    "timestamp": "20251107_011812",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_087_20251107_011812.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 88,
+    "timestamp": "20251107_011842",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_088_20251107_011842.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 89,
+    "timestamp": "20251107_011912",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_089_20251107_011912.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 90,
+    "timestamp": "20251107_011943",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_090_20251107_011943.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 91,
+    "timestamp": "20251107_012013",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_091_20251107_012013.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 92,
+    "timestamp": "20251107_012043",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_092_20251107_012043.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 93,
+    "timestamp": "20251107_012113",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_093_20251107_012113.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 94,
+    "timestamp": "20251107_012143",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_094_20251107_012143.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 95,
+    "timestamp": "20251107_012213",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_095_20251107_012213.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 96,
+    "timestamp": "20251107_012243",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_096_20251107_012243.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 97,
+    "timestamp": "20251107_012314",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_097_20251107_012314.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 98,
+    "timestamp": "20251107_012344",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_098_20251107_012344.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 99,
+    "timestamp": "20251107_012414",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_099_20251107_012414.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 100,
+    "timestamp": "20251107_012444",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_100_20251107_012444.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 101,
+    "timestamp": "20251107_012514",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_101_20251107_012514.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 102,
+    "timestamp": "20251107_012544",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_102_20251107_012544.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 103,
+    "timestamp": "20251107_012615",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_103_20251107_012615.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 104,
+    "timestamp": "20251107_012645",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_104_20251107_012645.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 105,
+    "timestamp": "20251107_012715",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_105_20251107_012715.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 106,
+    "timestamp": "20251107_012745",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_106_20251107_012745.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 107,
+    "timestamp": "20251107_012815",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_107_20251107_012815.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 108,
+    "timestamp": "20251107_012845",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_108_20251107_012845.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 109,
+    "timestamp": "20251107_012915",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_109_20251107_012915.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 110,
+    "timestamp": "20251107_012946",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_110_20251107_012946.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 111,
+    "timestamp": "20251107_013016",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_111_20251107_013016.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 112,
+    "timestamp": "20251107_013046",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_112_20251107_013046.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 113,
+    "timestamp": "20251107_013116",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_113_20251107_013116.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 114,
+    "timestamp": "20251107_013146",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_114_20251107_013146.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 115,
+    "timestamp": "20251107_013216",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_115_20251107_013216.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 116,
+    "timestamp": "20251107_013246",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_116_20251107_013246.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 117,
+    "timestamp": "20251107_013317",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_117_20251107_013317.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 118,
+    "timestamp": "20251107_013347",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_118_20251107_013347.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 119,
+    "timestamp": "20251107_013417",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_119_20251107_013417.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 120,
+    "timestamp": "20251107_013447",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_120_20251107_013447.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 121,
+    "timestamp": "20251107_013517",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_121_20251107_013517.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 122,
+    "timestamp": "20251107_013547",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_122_20251107_013547.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 123,
+    "timestamp": "20251107_013618",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_123_20251107_013618.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 124,
+    "timestamp": "20251107_013648",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_124_20251107_013648.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 125,
+    "timestamp": "20251107_013718",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_125_20251107_013718.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 126,
+    "timestamp": "20251107_013748",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_126_20251107_013748.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 127,
+    "timestamp": "20251107_013818",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_127_20251107_013818.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 128,
+    "timestamp": "20251107_013848",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_128_20251107_013848.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 129,
+    "timestamp": "20251107_013919",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_129_20251107_013919.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 130,
+    "timestamp": "20251107_013949",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_130_20251107_013949.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 131,
+    "timestamp": "20251107_014019",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_131_20251107_014019.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 132,
+    "timestamp": "20251107_014049",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_132_20251107_014049.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 133,
+    "timestamp": "20251107_014119",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_133_20251107_014119.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 134,
+    "timestamp": "20251107_014149",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_134_20251107_014149.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 135,
+    "timestamp": "20251107_014219",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_135_20251107_014219.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 136,
+    "timestamp": "20251107_014250",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_136_20251107_014250.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 137,
+    "timestamp": "20251107_014320",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_137_20251107_014320.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 138,
+    "timestamp": "20251107_014350",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_138_20251107_014350.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 139,
+    "timestamp": "20251107_014420",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_139_20251107_014420.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 140,
+    "timestamp": "20251107_014450",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_140_20251107_014450.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 141,
+    "timestamp": "20251107_014520",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_141_20251107_014520.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 142,
+    "timestamp": "20251107_014551",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_142_20251107_014551.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 143,
+    "timestamp": "20251107_014621",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_143_20251107_014621.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 144,
+    "timestamp": "20251107_014651",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_144_20251107_014651.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 145,
+    "timestamp": "20251107_014721",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_145_20251107_014721.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 146,
+    "timestamp": "20251107_014751",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_146_20251107_014751.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 147,
+    "timestamp": "20251107_014821",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_147_20251107_014821.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 148,
+    "timestamp": "20251107_014851",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_148_20251107_014851.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 149,
+    "timestamp": "20251107_014922",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_149_20251107_014922.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 150,
+    "timestamp": "20251107_014952",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_150_20251107_014952.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 151,
+    "timestamp": "20251107_015022",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_151_20251107_015022.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 152,
+    "timestamp": "20251107_015052",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_152_20251107_015052.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 153,
+    "timestamp": "20251107_015122",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_153_20251107_015122.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 154,
+    "timestamp": "20251107_015152",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_154_20251107_015152.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 155,
+    "timestamp": "20251107_015222",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_155_20251107_015222.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 156,
+    "timestamp": "20251107_015253",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_156_20251107_015253.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 157,
+    "timestamp": "20251107_015323",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_157_20251107_015323.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 158,
+    "timestamp": "20251107_015353",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_158_20251107_015353.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 159,
+    "timestamp": "20251107_015423",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_159_20251107_015423.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 160,
+    "timestamp": "20251107_015453",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_160_20251107_015453.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 161,
+    "timestamp": "20251107_015523",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_161_20251107_015523.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 162,
+    "timestamp": "20251107_015554",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_162_20251107_015554.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 163,
+    "timestamp": "20251107_015624",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_163_20251107_015624.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 164,
+    "timestamp": "20251107_015654",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_164_20251107_015654.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 165,
+    "timestamp": "20251107_015724",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_165_20251107_015724.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 166,
+    "timestamp": "20251107_015754",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_166_20251107_015754.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 167,
+    "timestamp": "20251107_015824",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_167_20251107_015824.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 168,
+    "timestamp": "20251107_015854",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_168_20251107_015854.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 169,
+    "timestamp": "20251107_015925",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_169_20251107_015925.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 170,
+    "timestamp": "20251107_015955",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_170_20251107_015955.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 171,
+    "timestamp": "20251107_020025",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_171_20251107_020025.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 172,
+    "timestamp": "20251107_020055",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_172_20251107_020055.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 173,
+    "timestamp": "20251107_020125",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_173_20251107_020125.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 174,
+    "timestamp": "20251107_020155",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_174_20251107_020155.log"
+  },
+  {
+    "tickers": {},
+    "portfolio": {
+      "net_violation": false,
+      "gross_violation": false
+    },
+    "tenders_accepted": 0,
+    "total_pnl": 0.0,
+    "total_remaining_inv": 0.0,
+    "success": true,
+    "error": null,
+    "run_number": 175,
+    "timestamp": "20251107_020226",
+    "returncode": 1,
+    "log_file": "/Users/minhtam/Downloads/drive-download-20251107T053326Z-1-001/overnight_runs/logs/run_175_20251107_020226.log"
+  }
+]

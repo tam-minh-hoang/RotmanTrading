@@ -1,0 +1,231 @@
+"""
+COMPETITION DAY QUICK REFERENCE
+================================
+
+⚡ FAST PARAMETER TUNING GUIDE ⚡
+
+BEFORE THE COMPETITION:
+1. Run test_strategy.py to understand the bot
+2. Pick your starting config (recommend: Balanced)
+3. Do 2-3 practice runs
+4. Have backup configs ready
+
+DURING FIRST 30 SECONDS:
+- Watch your fills: Getting any?
+- Watch competitors: Undercutting you?
+- Watch position: Moving too fast?
+
+QUICK ADJUSTMENTS
+=================
+
+PROBLEM: Not getting filled
+FIX: Decrease these in market_maker.py:
+  config.PHASE_1_BASE_SPREAD = 0.02  (from 0.03)
+  config.PHASE_2_BASE_SPREAD = 0.03  (from 0.05)
+
+PROBLEM: Too many fills on one side (inventory skewed)
+FIX: Increase this:
+  config.INVENTORY_SKEW_FACTOR = 0.00015  (from 0.0001)
+
+PROBLEM: Position hitting 20k+ too often  
+FIX: Be more conservative:
+  config.SOFT_POSITION_LIMIT = 18000  (from 20000)
+  config.PHASE_1_BASE_SIZE = 3000  (from 4000)
+
+PROBLEM: Not unwinding fast enough at end
+FIX: Start unwinding earlier:
+  config.PHASE_3_END = 240  (starts at 240s instead of 210s)
+  config.PHASE_2_END = 180
+
+PROBLEM: Getting undercut by competitors
+FIX: Be more aggressive:
+  config.PHASE_1_BASE_SPREAD = 0.02
+  config.NUM_LEVELS = 5
+
+PROBLEM: Volatility causing losses
+FIX: Widen in volatility:
+  config.VOLATILITY_MULTIPLIER = 2.5  (from 2.0)
+  config.HIGH_VOLATILITY_THRESHOLD = 0.012  (from 0.015)
+
+
+CRITICAL PARAMETERS EXPLAINED
+=============================
+
+BASE_SPREAD (most important!)
+  - Lower = more competitive, more fills, more risk
+  - Higher = safer, fewer fills, less profit
+  - Recommended range: 0.02 - 0.06
+  - Start: 0.03
+
+INVENTORY_SKEW_FACTOR
+  - How fast you unwind positions
+  - Lower = slower unwinding
+  - Higher = faster unwinding (might get bad prices)
+  - Recommended range: 0.00005 - 0.00020
+  - Start: 0.0001
+
+BASE_SIZE
+  - Larger = more profit per trade, more inventory risk
+  - Smaller = safer, less profit
+  - Recommended range: 2000 - 5000
+  - Start: 4000 (Phase 1), taper down
+
+NUM_LEVELS
+  - More levels = more order book presence
+  - Fewer levels = simpler strategy
+  - Recommended range: 3 - 6
+  - Start: 4
+
+SOFT_POSITION_LIMIT
+  - When to start unwinding
+  - Lower = more conservative
+  - Higher = more aggressive
+  - Recommended range: 15000 - 22000
+  - Start: 20000
+
+
+WHAT TO WATCH
+=============
+
+Good Signs ✅
+- Steady fills on both sides
+- Position staying under 15k
+- Frequent small profits
+- Bot adapting to conditions
+
+Bad Signs ⚠️
+- Only fills on one side (adverse selection)
+- Position consistently hitting 20k+
+- No fills for 30+ seconds
+- Large losses accumulating
+
+Emergency Signs 🚨
+- Position over 23k (near hard limit)
+- Rapid fills all on one side
+- Bot crashed/frozen
+- Time < 60s and position > 10k
+
+
+PHASE GUIDE
+===========
+
+Phase 1 (0-90s): AGGRESSIVE
+Goal: Capture volume, build profits
+Watch: Don't get too skewed
+Strategy: Tight spreads, full sizes
+
+Phase 2 (90-210s): BALANCED  
+Goal: Manage inventory, steady profits
+Watch: Keep position under control
+Strategy: Medium spreads, adjust for inventory
+
+Phase 3 (210-300s): UNWIND
+Goal: Flatten position before end
+Watch: Time remaining vs position
+Strategy: One-sided if needed, prioritize flattening
+
+
+EMERGENCY PROCEDURES
+====================
+
+If position > 23k with 60s left:
+1. Manually cancel config edits
+2. Set NUM_LEVELS = 6
+3. One-sided quote aggressively
+4. Accept you might lose a bit to flatten
+
+If bot crashes:
+1. Manually cancel all orders in RIT
+2. Note your position
+3. Restart with ConservativeConfig
+4. May need to manually trade to flatten
+
+If not getting filled at all:
+1. Check API connection
+2. Verify orders are placing (check RIT)
+3. Try: config.PHASE_1_BASE_SPREAD = 0.01
+4. Increase NUM_LEVELS = 6
+
+
+COMPETITION STRATEGY
+====================
+
+Conservative Start (Recommended):
+- Use BalancedConfig or ConservativeConfig
+- Observe market for first 60s
+- Adjust if needed
+- Better to finish positive and flat than swing for fences
+
+Aggressive Start (Risky):
+- Use AggressiveConfig
+- Capture early volume
+- Watch inventory closely
+- Switch to Balanced at 90s if skewed
+
+Adaptive Approach (Advanced):
+- Start Balanced
+- Monitor competitor behavior
+- Adjust spreads to stay competitive
+- Prioritize inventory management
+
+
+FINAL CHECKLIST
+===============
+
+Before starting:
+[ ] api_wrapper.py in correct location
+[ ] Config selected and tested
+[ ] RIT server running
+[ ] Position limits understood
+[ ] Backup config ready
+[ ] Test run completed
+
+During competition:
+[ ] Bot started successfully
+[ ] Getting fills within 30s
+[ ] Position under control
+[ ] P&L looking positive
+[ ] Monitoring unwinding in Phase 3
+
+After competition:
+[ ] Note final position
+[ ] Note final P&L
+[ ] Cancel all remaining orders
+[ ] Document what worked/didn't
+
+
+KEY SUCCESS METRICS
+===================
+
+Excellent:
+- Final position: < 5,000 shares
+- Fill rate: 50-100 fills/min
+- Both sides filling regularly
+- Positive P&L
+
+Good:
+- Final position: < 10,000 shares
+- Fill rate: 30-50 fills/min
+- Mostly balanced fills
+- Small positive or breakeven P&L
+
+Needs Improvement:
+- Final position: > 15,000 shares
+- Fill rate: < 20 fills/min
+- Very skewed fills
+- Negative P&L
+
+
+REMEMBER
+========
+
+✅ Flat position is better than profit with risk
+✅ Consistent small gains beat one big win
+✅ Inventory management is #1 priority
+✅ Don't fight the trend
+✅ Simpler is often better
+✅ Test before competing
+
+
+GOOD LUCK! 🚀
+"""
